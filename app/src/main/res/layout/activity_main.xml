@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/numero6"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="6"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/numero5"
+        app:layout_constraintVertical_chainStyle="spread" />
+
+    <TextView
+        android:id="@+id/nom6"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:background="#D0D0D0"
+        android:gravity="center_vertical"
+        android:paddingStart="15dp"
+        android:text=""
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/numero6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/numero6"
+        app:layout_constraintBottom_toBottomOf="@id/numero6" />
+
+    <TextView
+        android:id="@+id/numero5"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="5"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/numero6"
+        app:layout_constraintBottom_toTopOf="@id/numero4" />
+
+    <TextView
+        android:id="@+id/nom5"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:background="#D0D0D0"
+        android:gravity="center_vertical"
+        android:paddingStart="15dp"
+        android:text=""
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/numero5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/numero5"
+        app:layout_constraintBottom_toBottomOf="@id/numero5" />
+
+    <TextView
+        android:id="@+id/numero4"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="4"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/numero5"
+        app:layout_constraintBottom_toTopOf="@id/numero3" />
+
+    <TextView
+        android:id="@+id/nom4"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:background="#D0D0D0"
+        android:gravity="center_vertical"
+        android:paddingStart="15dp"
+        android:text=""
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/numero4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/numero4"
+        app:layout_constraintBottom_toBottomOf="@id/numero4" />
+
+    <TextView
+        android:id="@+id/numero3"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="3"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/numero4"
+        app:layout_constraintBottom_toTopOf="@id/numero2" />
+
+    <TextView
+        android:id="@+id/nom3"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:background="#D0D0D0"
+        android:gravity="center_vertical"
+        android:paddingStart="15dp"
+        android:text=""
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/numero3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/numero3"
+        app:layout_constraintBottom_toBottomOf="@id/numero3" />
+
+    <TextView
+        android:id="@+id/numero2"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="2"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/numero3"
+        app:layout_constraintBottom_toTopOf="@id/numero1" />
+
+    <TextView
+        android:id="@+id/nom2"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:background="#D0D0D0"
+        android:gravity="center_vertical"
+        android:paddingStart="15dp"
+        android:text=""
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/numero2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/numero2"
+        app:layout_constraintBottom_toBottomOf="@id/numero2" />
+
+    <TextView
+        android:id="@+id/numero1"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="1"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/numero2"
+        app:layout_constraintBottom_toTopOf="@id/image1" />
+
+    <TextView
+        android:id="@+id/nom1"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:background="#D0D0D0"
+        android:gravity="center_vertical"
+        android:paddingStart="15dp"
+        android:text=""
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/numero1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/numero1"
+        app:layout_constraintBottom_toBottomOf="@id/numero1" />
+
+    <ImageView
+        android:id="@+id/image1"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:contentDescription="Chiffre 1"
+        android:scaleType="fitCenter"
+        android:src="@drawable/un"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/image2"
+        app:layout_constraintTop_toBottomOf="@id/numero1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <ImageView
+        android:id="@+id/image2"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:contentDescription="Chiffre 2"
+        android:scaleType="fitCenter"
+        android:src="@drawable/deux"
+        app:layout_constraintStart_toEndOf="@id/image1"
+        app:layout_constraintEnd_toStartOf="@id/image3"
+        app:layout_constraintTop_toTopOf="@id/image1"
+        app:layout_constraintBottom_toBottomOf="@id/image1"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <ImageView
+        android:id="@+id/image3"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:contentDescription="Chiffre 3"
+        android:scaleType="fitCenter"
+        android:src="@drawable/trois"
+        app:layout_constraintStart_toEndOf="@id/image2"
+        app:layout_constraintEnd_toStartOf="@id/image4"
+        app:layout_constraintTop_toTopOf="@id/image1"
+        app:layout_constraintBottom_toBottomOf="@id/image1"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <ImageView
+        android:id="@+id/image4"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:contentDescription="Chiffre 4"
+        android:scaleType="fitCenter"
+        android:src="@drawable/quatre"
+        app:layout_constraintStart_toEndOf="@id/image3"
+        app:layout_constraintEnd_toStartOf="@id/image5"
+        app:layout_constraintTop_toTopOf="@id/image1"
+        app:layout_constraintBottom_toBottomOf="@id/image1"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <ImageView
+        android:id="@+id/image5"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:contentDescription="Chiffre 5"
+        android:scaleType="fitCenter"
+        android:src="@drawable/cinq"
+        app:layout_constraintStart_toEndOf="@id/image4"
+        app:layout_constraintEnd_toStartOf="@id/image6"
+        app:layout_constraintTop_toTopOf="@id/image1"
+        app:layout_constraintBottom_toBottomOf="@id/image1"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <ImageView
+        android:id="@+id/image6"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:contentDescription="Chiffre 6"
+        android:scaleType="fitCenter"
+        android:src="@drawable/six"
+        app:layout_constraintStart_toEndOf="@id/image5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/image1"
+        app:layout_constraintBottom_toBottomOf="@id/image1"
+        app:layout_constraintHorizontal_weight="1" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
