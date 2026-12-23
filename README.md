@@ -35,6 +35,12 @@ From a terminal:
 
 On Windows, use `gradlew.bat` instead. The debug APK is generated in `app/build/outputs/apk/debug/`.
 
+## Manual verification checklist
+
+- Tap all six controls independently and confirm that each label toggles.
+- Rotate the emulator or recreate the activity and check that the visibility state is restored.
+- Confirm that all controls remain usable on a narrow display.
+
 ## Présentation française
 
 Exercice Kotlin sur les événements tactiles, l’état de visibilité indépendant et la restauration de l’interface après recréation de l’activité.
