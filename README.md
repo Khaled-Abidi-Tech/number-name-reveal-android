@@ -34,3 +34,11 @@ From a terminal:
 ```
 
 On Windows, use `gradlew.bat` instead. The debug APK is generated in `app/build/outputs/apk/debug/`.
+
+## Présentation française
+
+Exercice Kotlin sur les événements tactiles, l’état de visibilité indépendant et la restauration de l’interface après recréation de l’activité.
+
+## Portfolio professionnel / Developer portfolio
+
+[Case studies · Études de cas](https://khaled-abidi-tech.github.io/#projects)
